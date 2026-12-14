@@ -80,6 +80,26 @@
 
     .cve-id a:hover { text-decoration: underline; }
 
+    .poc-link {
+      display: inline-block;
+      margin-top: 0.3em;
+      font-family: "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #0969da;
+      text-decoration: none;
+      border: 1px solid #d0d7de;
+      border-radius: 3px;
+      padding: 0.1em 0.4em;
+      white-space: nowrap;
+    }
+
+    .poc-link:hover {
+      background: #0969da;
+      color: #fff;
+      border-color: #0969da;
+    }
+
     .component {
       font-family: "SF Mono", "Fira Code", "Fira Mono", Menlo, Consolas, monospace;
       font-size: 0.85rem;
@@ -383,7 +403,7 @@
         </td>
       </tr>
       <tr>
-        <td class="cve-id">CVE-2026-113915</td>
+        <td class="cve-id">CVE-2026-113915<br><a href="https://github.com/andrd3v/CVE-2026-113915" target="_blank" rel="noopener" class="poc-link">PoC &#8599;</a></td>
         <td><span class="component">MediaAnalysis</span></td>
         <td class="cvss"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113915" target="_blank" rel="noopener" class="cvss-badge cvss-medium">4.7</a></td>
         <td>An app may be able to access sensitive user data (any media files including hidden photos)</td>
@@ -439,7 +459,7 @@
         </td>
       </tr>
       <tr>
-        <td class="cve-id">CVE-2026-43783</td>
+        <td class="cve-id">CVE-2026-43783<br><a href="https://github.com/andrd3v/CVE-2026-43783" target="_blank" rel="noopener" class="poc-link">PoC &#8599;</a></td>
         <td><span class="component">DesktopServices</span></td>
         <td class="cvss"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-43783" target="_blank" rel="noopener" class="cvss-badge cvss-high">7.8</a></td>
         <td>A malicious app may be able to gain root privileges</td>
