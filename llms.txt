@@ -1,0 +1,54 @@
+# Ilya Andr (@andrd3v)
+
+> Personal research website of Ilya Andr (andrd3v), an iOS and macOS security researcher, reverse engineer, and iOS R&D engineer at Positive Technologies. The site documents Apple security research, publicly disclosed vulnerabilities, technical write-ups, research tools, conference talks, professional experience, and media coverage.
+
+Base URL: https://andrd3v.github.io/
+
+Ilya's work focuses on Apple platform security, XPC and NSXPC, Mach IPC, privileged system daemons, App Sandbox and TCC, authorization and entitlement checks, local privilege escalation, application privacy, ARM64/ARM64e internals, and runtime protection for iOS applications (RASP).
+
+## Main pages
+
+- [Home](https://andrd3v.github.io/): Research blog and index of articles, projects, and public profiles.
+- [CVE List](https://andrd3v.github.io/cves/index.html): Vulnerability identifiers, affected components, security impact, CVSS scores, supported platforms, and links to official Apple advisories and NVD.
+- [Talks](https://andrd3v.github.io/talks/index.html): Public presentations with event information, slides, source repositories, and related articles.
+- [Experience](https://andrd3v.github.io/experience/index.html): Career and research timeline, including iOS R&D at Positive Technologies, Apple vulnerability disclosure, and the 2025 Russian national information security olympiad finals.
+- [Media](https://andrd3v.github.io/media/index.html): Chronological archive of press coverage and research mentions in English, Russian, Chinese, and Italian, including PT SWARM, TASS, SecurityLab, Gazeta.ru, Habr, and other outlets.
+
+## Vulnerability research
+
+- [CVE-2026-113915 — iOS photo library privacy bypass](https://andrd3v.github.io/cve-2026-113915/index.html): Published November 30, 2026. Analysis of a TOCTOU vulnerability in mediaanalysisd that exposed protected photos and videos, including Hidden and Recently Deleted albums, to unauthorized applications.
+- [CVE-2026-43783 — macOS local privilege escalation](https://andrd3v.github.io/cve-2026-43783/index.html): Dated August 13, 2026. Analysis of insufficient authorization and path handling in DesktopServicesHelper, allowing local root privilege escalation on affected macOS versions.
+- [Apple Classroom and macOS screen locking](https://andrd3v.github.io/macOS-classroom-ransomware/index.html): Published April 24, 2026. Research on how Classroom-related IPC can allow a sandboxed application to lock the screen and prevent user interaction. Not classified as a security issue by Apple.
+- [Touch Bar Debug HUD via XPC](https://andrd3v.github.io/touchbarHUD/index.html): Published March 5, 2026. Examination of the macOS DFRHUD service and its client authorization behavior.
+
+## Reverse engineering and research tools
+
+- [axpc — macOS IPC monitoring](https://andrd3v.github.io/andrxpc/index.html): Published November 8, 2026. Research tool for inspecting XPC, NSXPC, Mach bootstrap, CFMessagePort, and distributed notifications, including an interactive terminal interface and MCP integration. The published setup has specific architecture and security configuration requirements.
+- [Detecting task_for_pid and pid_for_task](https://andrd3v.github.io/detecting-tfp/index.html): Published June 25, 2026. Research into identifying Mach task-port acquisition using the CS_INVALID_ALLOWED code-signing flag and csops().
+- [Cross-Process Dylib Injection via remote_call](https://andrd3v.github.io/injector/index.html): Published June 7, 2026. ARM64 remote function-call and dynamic library loading research.
+- [Reverse Engineering Apple DeviceCheck](https://andrd3v.github.io/dcdev/index.html): Published August 3, 2025. Analysis of iOS DeviceCheck token generation, daemon communication, framework internals, and cryptographic processing.
+
+## Research publications and conference presentations
+
+- [PT SWARM — CVE-2026-113915](https://ptswarm.com/blog/cve-2026-113915-racing-mediaanalysisd-to-exfiltrate-the-ios-photo-library/): Original research publication on the iOS MediaAnalysis privacy vulnerability.
+- [PT SWARM — CVE-2026-43783](https://ptswarm.com/blog/cve-2026-43783-repair-permissions-get-root-lpe-via-desktopserviceshelper-in-macos-26-5/): Original research publication on macOS DesktopServicesHelper privilege escalation.
+- [Positive Hack Talks Goa 2026](https://phtalks.pt.community/goa): Official event page for the December 10, 2026 presentation in Panaji, Goa, India. Ilya Andr and Mikhail Lozhnikov presented research on CVE-2026-113915.
+- [Positive Hack Talks Goa 2026 slides](https://github.com/andrd3v/CVE-2026-113915/blob/main/phtalks_goa_2026.pdf): Slide deck accompanying the conference presentation.
+
+## Source repositories
+
+- [CVE-2026-113915](https://github.com/andrd3v/CVE-2026-113915): Supporting research materials for the MediaAnalysis vulnerability.
+- [CVE-2026-43783](https://github.com/andrd3v/CVE-2026-43783): Supporting research materials for the DesktopServicesHelper vulnerability.
+- [axpc](https://github.com/andrd3v/axpc): macOS IPC observation and analysis project.
+- [tfp_and_pft_detect](https://github.com/andrd3v/tfp_and_pft_detect): Mach task-port detection research.
+- [injector](https://github.com/andrd3v/injector): ARM64 remote function-call research project.
+- [macOS-classroom-ransomware](https://github.com/andrd3v/macOS-classroom-ransomware): Research demonstration of Classroom-related screen locking.
+- [touchbarHUD](https://github.com/andrd3v/touchbarHUD): Touch Bar debug overlay research.
+- [dcdev](https://github.com/andrd3v/dcdev): Apple DeviceCheck reverse engineering research.
+
+## Official profiles
+
+- [GitHub](https://github.com/andrd3v): Public repositories and research projects.
+- [X](https://x.com/andrd3v): Research updates and public announcements.
+- [Telegram](https://t.me/andrd3v): Research posts and project announcements.
+- [LinkedIn](https://www.linkedin.com/in/iandrd3v): Professional profile.
